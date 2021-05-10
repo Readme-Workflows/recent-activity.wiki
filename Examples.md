@@ -24,7 +24,7 @@ It's recommended to use a website such as [crontab.guru][guru] to create and eva
 Here are some example syntaxes you can use:
 
 - `*/30 * * * *` - Execute the action every **30 minutes** (48 times a day)
-- `0,30 * * * *` - Execute the action **at xx:00 and x:30** (48 times a day)  
+- `0,30 * * * *` - Execute the action **at XX:00 and XX:30** (48 times a day)  
   *This is essentially the same as the previous option but for precise times.*
 - `0 */12 * * *` - Execute the action every **12 hours** (2 times a day)
 - `0 0,12 * * *` - Execute the action **at 00:00 and 12:00** (2 times a day)  
