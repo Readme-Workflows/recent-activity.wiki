@@ -70,8 +70,8 @@ jobs:
     name: Update Profile README
 
     steps:
-      - uses: actions/checkout@v2
-      - uses: Readme-Workflows/recent-activity@main
+      - uses: actions/checkout@v2.3.4
+      - uses: Readme-Workflows/recent-activity@v1.2.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -111,8 +111,8 @@ jobs:
     name: Update Profile README
 
     steps:
-      - uses: actions/checkout@v2
-      - uses: Readme-Workflows/recent-activity@main
+      - uses: actions/checkout@v2.3.4
+      - uses: Readme-Workflows/recent-activity@v1.2.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -142,8 +142,8 @@ jobs:
     name: Update Profile README
 
     steps:
-      - uses: actions/checkout@v2
-      - uses: Readme-Workflows/recent-activity@main
+      - uses: actions/checkout@v2.3.4
+      - uses: Readme-Workflows/recent-activity@v1.2.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -186,8 +186,8 @@ jobs:
     name: Update Profile README
 
     steps:
-      - uses: actions/checkout@v2
-      - uses: Readme-Workflows/recent-activity@main
+      - uses: actions/checkout@v2.3.4
+      - uses: Readme-Workflows/recent-activity@v1.2.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -224,8 +224,8 @@ jobs:
     name: Update Profile README
 
     steps:
-      - uses: actions/checkout@v2
-      - uses: Readme-Workflows/recent-activity@main
+      - uses: actions/checkout@v2.3.4
+      - uses: Readme-Workflows/recent-activity@v1.2.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
