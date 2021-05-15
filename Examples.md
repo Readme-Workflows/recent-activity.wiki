@@ -6,6 +6,10 @@
 
 This page contains examples of using various options of this GitHub Action and also displays example outputs of those settings.
 
+Make sure to replace `{version}` with the latest release available.
+
+> ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/Readme-Workflows/recent-activity?label=Latest%20Version)
+
 ## Table of Contents
 - [Different delays](#different-delays)
 - [More displayed Activities](#more-displayed-activities)
