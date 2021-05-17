@@ -17,6 +17,7 @@ Make sure to replace `{version}` with the latest release available.
 - [Different Activity Messages](#different-activity-messages)
 - [Disable specific Activities](#disable-specific-activities)
 - [Different `{URL}` text](#different-url-text)
+- [Different Date and time format](#different-date-and-time-format)
 
 ----
 ### Different delays
@@ -247,3 +248,50 @@ jobs:
 3. 🗣 Commented on [#3](https://github.com/Readme-Workflows/recent-activity/discussions/3) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/discussions/3)
 4. ❗️ Closed issue [#4](https://github.com/Readme-Workflows/recent-activity/issues/4) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/issues/4)
 5. Made Pull request [`Readme-Workflows/recent-activity#6`](https://github.com/Readme-Workflows/recent-activity/pull/6)
+
+----
+### Different Date and Time format
+
+[Version 1.3.0]() added options to display a date and time of when the Activity-list was last updated.  
+By default is the displayed text `Last Updated: {DATE}` where `{DATE}` is the pattern `dddd, mmmm dS, yyyy, h:MM:ss TT` with timezone `GMT+0000`.
+
+You may want to change this text and time which Recent-Activity allows.
+
+**YAML Example**  
+```yaml
+name: Update README
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Update Profile README
+
+    steps:
+      - uses: actions/checkout@v2.3.4
+      - uses: Readme-Workflows/recent-activity@{version}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          TIMEZONE_OFFSET: "+1:00"
+          DATE_STRING: "Last update: `{DATE}`"
+          DATE_FORMAT: "dd.mm.yyyy HH:MM:ss"
+```
+
+**Notes:**
+
+- To display the date will you need to use the `<!--RECENT_ACTIVITY:last_update-->` comment.
+- The `TIMEZONE_OFFSET` is in the format `+xx:xx`/`-xx:xx` and always relative to GMT. So a value of `+1:00` becomes `GMT+0100`
+
+**Output:**
+Last update: `01.01.2021 00:00:00`
+
+1. ❗️ Closed issue [#5](https://github.com/Readme-Workflows/recent-activity/issues/5) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/issues/5)
+2. 🎉 Merged PR [#6](https://github.com/Readme-Workflows/recent-activity/pull/6) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/pull/6)
+3. 🗣 Commented on [#3](https://github.com/Readme-Workflows/recent-activity/discussions/3) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/discussions/3)
+4. ❗️ Closed issue [#4](https://github.com/Readme-Workflows/recent-activity/issues/4) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/issues/4)
+5. 💪 Opened PR [#6](https://github.com/Readme-Workflows/recent-activity/pull/6) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/pull/6)
