@@ -4,6 +4,9 @@
 
 [placeholders]: https://github.com/Readme-Workflows/recent-activity#placeholders
 
+[release_1.3.0]: https://github.com/Readme-Workflows/recent-activity/releases/tag/v1.3.0
+[dateFormat]: https://www.npmjs.com/package/dateformat
+
 This page contains examples of using various options of this GitHub Action and also displays example outputs of those settings.
 
 Make sure to replace `{version}` with the latest release available.
@@ -45,20 +48,11 @@ For example, would `* */12 * * *` result in the action being executed every 5 mi
 
 The `MAX_LINES` option allows you to set a higher number of lines to display.
 
-Something worth mentioning is, that the Action will add a `<!--END_SECTION:activity-->` HTML Comment and won't update the list past this line.  
-This means that if you have the following markdown from a past action run...  
-```markdown
-<!--START_SECTION:activity-->
-1. ❗️ Closed issue [#5](https://github.com/Readme-Workflows/recent-activity/issues/5) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/issues/5)
-2. 🎉 Merged PR [#6](https://github.com/Readme-Workflows/recent-activity/pull/6) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/pull/6)
-3. 🗣 Commented on [#3](https://github.com/Readme-Workflows/recent-activity/discussions/3) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/discussions/3)
-4. ❗️ Closed issue [#4](https://github.com/Readme-Workflows/recent-activity/issues/4) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/issues/4)
-5. 💪 Opened PR [#6](https://github.com/Readme-Workflows/recent-activity/pull/6) in [Readme-Workflows/recent-activity](https://github.com/Readme-Workflows/recent-activity/pull/6)
-<!--END_SECTION:activity-->
-```
-...and increase the `MAX_LINES` option to f.e. 10, will the Action NOT increase the list to 10 entries, but keep it at 5.
+Something worth mentioning is, that the Action will add a `<!--RECENT_ACTIVITY:end-->` HTML Comment when it doesn't exist.  
+When this comment does exist will the Action add entries to the list until it reaches this commend or reaches `MAX_LINES` amount. Whichever happens first.
 
-To fix this, remove the Comment and every entry from the file before executing the action again.
+This means that the Action won't go past X entries when it hits the comment before `MAX_LINES` of entries was reached.  
+To fix this, simply remove the `<!--RECENT_ACTIVITY:end-->` comment together with any existing List entry and trigger the action again.
 
 **YAML-Example:**  
 ```yaml
@@ -252,7 +246,7 @@ jobs:
 ----
 ### Different Date and Time format
 
-[Version 1.3.0]() added options to display a date and time of when the Activity-list was last updated.  
+[Version 1.3.0][release_1.3.0] added options to display a date and time of when the Activity-list was last updated.  
 By default is the displayed text `Last Updated: {DATE}` where `{DATE}` is the pattern `dddd, mmmm dS, yyyy, h:MM:ss TT` with timezone `GMT+0000`.
 
 You may want to change this text and time which Recent-Activity allows.
@@ -286,6 +280,8 @@ jobs:
 
 - To display the date will you need to use the `<!--RECENT_ACTIVITY:last_update-->` comment.
 - The `TIMEZONE_OFFSET` is in the format `+xx:xx`/`-xx:xx` and always relative to GMT. So a value of `+1:00` becomes `GMT+0100`
+
+Read more about the Date format [here][dateFormat].
 
 **Output:**
 Last update: `01.01.2021 00:00:00`
