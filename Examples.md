@@ -7,6 +7,12 @@
 [release_1.3.0]: https://github.com/Readme-Workflows/recent-activity/releases/tag/v1.3.0
 [dateFormat]: https://www.npmjs.com/package/dateformat
 
+> # Deprecation
+> This page is outdated and won't receive any further updates.  
+> It remains to keep a place for people still using versions `v1.3.0` and older. Please consider updating to `v2.0.0` or newer to use the [[new Configuration file|Configuration]].
+
+----
+
 This page contains examples of using various options of this GitHub Action and also displays example outputs of those settings.
 
 Make sure to replace `{version}` with the latest release available.
