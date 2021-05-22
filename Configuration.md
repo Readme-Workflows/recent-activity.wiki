@@ -114,6 +114,7 @@ The `messages` section contains all the different messages you can set for the A
 
 **Notes about Placeholders:**  
 - Available Placeholders are: `{DATE}`, `{ID}`, `{FORK}`, `{REPO}`, `{URL}` and `{WIKI}`
+- Each option only supports specific Placeholders which are mentioned in the `Supported Placeholders` section.
 - With the exception of `{DATE}` and `{WIKI}` will all placeholders be turned into embedded links (i.e. `{ID}` becomes `[#1](:url)`)
   - `{ID}` and `{REPO}` can be used in [`url_text`](#url_text) and won't be turned into embedded links. `{ID}` will still be prefixed with a `#`
 
