@@ -1,3 +1,4 @@
+[discord]: https://discord.gg/2a9VC4AK6x
 [sample]: https://github.com/Readme-Workflows/recent-activity/blob/main/sample.yml
 [timezones]: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 [dateformat]: https://www.npmjs.com/package/dateformat
