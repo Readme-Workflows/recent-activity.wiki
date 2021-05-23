@@ -111,6 +111,21 @@ There are two valid ways to set names for disabling:
     - event3
   ```
 
+You can currently set the following values:
+
+| Type:         | Disabled Actions:                                 |
+| ------------- | ------------------------------------------------- |
+| `comments`    | Commenting on Issues, Pull requests or Commits    |
+| `create_repo` | Creating a new Repository                         |
+| `fork`        | Forking a Repository                              |
+| `issues`      | Opening or closing Issues                         |
+| `member`      | Getting added as a Collaborator/Member            |
+| `pr`          | Opening, closing or Merging a Pull request        |
+| `release`     | Publishing a new Release                          |
+| `review`      | Approving or requesting Changes in a Pull request |
+| `star`        | Starring a Repository                             |
+| `wiki`        | Creating a new Wiki page                          |
+
 #### `url_text`
 > **Default:** `{REPO}{ID}`
 
