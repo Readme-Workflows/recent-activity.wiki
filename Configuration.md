@@ -7,6 +7,7 @@ Version 2 of the Recent-Activity Action provided a new Configuration file which 
 ## Table of Contents
 
 - [Setup](#setup)
+- [Inputs](#inputs)
 - [Sample Configuration](#sample-configuration)
 - [Options](#options)
   - [Settings](#settings)
@@ -41,11 +42,24 @@ If you want to change the location and/or name of the file used, add a `CONFIG_F
 
 As an example, wanting to use a file called `activity-config.yml` in the `.github` directory will require you to set `CONFIG_FILE: './.github/activity-config.yml` as a with-option.
 
+## Inputs
+The Action allows different Inputs through the usage of the `with` option.
+
+### `GH_USERNAME`
+This input sets the name to use for getting the Activities to display.  
+This defaults to the owner of the Repository.
+
+### `CONFIG_FILE`
+This input allows to change the location of the YAML file used as Configuration.  
+By default is this `./.github/recent-activity.config.yml` but can be changed to any alternative path relative to your Repository's root-directory.
+
 ## Sample Configuration
 You can find a sample Configuration file in the [`sample.yml`][sample] of the Repository.
 
 ## Options
 The config file is split into two major sections: [Settings](#settings) and [Messages](#messages).
+
+Every option in the file is **optional** and will default to a specific value (See `Default` section for what)
 
 ### Settings
 The `Settings` area contains various settings to configure.
@@ -73,10 +87,28 @@ The `readme_file` options sets the path relative to your repository's root-direc
 Only valid Markdown files are supported.
 
 #### `disabled_events`
-> **Default:** `[]` (Empty)
+> **Default:** `[comments]`
 
-With the `disabled_events` option can you set a list of events that the Action should ignore when creating the Activity-list.  
-The list can either be an actual String list, or a comma-separated array in the form `[entry1, entry2, entry3]`.
+With the `disabled_events` option can you set a list of events that the Action should ignore when creating the Activity-list.
+
+There are two valid ways to set names for disabling:
+
+- **option 1:**
+  
+  ```yaml
+  settings:
+    disabled_events: [event1, event2, event3]
+  ```
+
+- **Option 2:**
+  
+  ```yaml
+  settings:
+    disabled_events:
+    - event1
+    - event2
+    - event3
+  ```
 
 #### `url_text`
 > **Default:** `{REPO}{ID}`
