@@ -88,7 +88,7 @@ The `readme_file` options sets the path relative to your repository's root-direc
 Only valid Markdown files are supported.
 
 #### `disabled_events`
-> **Default:** `[comments]`
+> **Default:** `[]`
 
 With the `disabled_events` option can you set a list of events that the Action should ignore when creating the Activity-list.
 
@@ -115,7 +115,7 @@ You can currently set the following values:
 
 | Type:         | Disabled Actions:                                 |
 | ------------- | ------------------------------------------------- |
-| `comments`    | Commenting on Issues, Pull requests or Commits    |
+| `comments`    | Commenting on Issues    |
 | `create_repo` | Creating a new Repository                         |
 | `fork`        | Forking a Repository                              |
 | `issues`      | Opening or closing Issues                         |
