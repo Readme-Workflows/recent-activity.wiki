@@ -88,7 +88,7 @@ The `readme_file` options sets the path relative to your repository's root-direc
 Only valid Markdown files are supported.
 
 #### `disabled_events`
-> **Default:** `[]` (Empty)
+> **Default:** `[comments]`
 
 With the `disabled_events` option can you set a list of events that the Action should ignore when creating the Activity-list.
 
