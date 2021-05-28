@@ -3,6 +3,8 @@
 [timezones]: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 [dateformat]: https://www.npmjs.com/package/dateformat
 
+# Configuring - Recent Activity
+
 Version 2 of the Recent-Activity Action provided a new Configuration file which allows a much easier setup of the action without the need to create dozens of `with` options.
 
 ## Table of Contents
@@ -110,6 +112,15 @@ There are two valid ways to set names for disabling:
     - event2
     - event3
   ```
+#### `commit_username`
+> **Default:** `readme-bot`
+
+This setting allows you to change what is the author of the Committer.
+
+#### `commit_email`
+> **Default:** `41898282+github-actions[bot]@users.noreply.github.com`
+
+This setting allows you to change what is the email of the Committer.
 
 You can currently set the following values:
 
