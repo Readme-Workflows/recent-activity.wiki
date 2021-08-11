@@ -1,6 +1,3 @@
-[image]: https://docs.github.com/assets/images/help/repository/repo-username-match.png
-[github docs]: https://docs.github.com/en/github/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme#adding-a-profile-readme
-
 [template]: https://github.com/Readme-Workflows/activity-template
 [sample]: https://github.com/Readme-Workflows/recent-activity/blob/main/sample.yml
 
@@ -13,9 +10,6 @@ If you have a Profile-README already can you skip to the next step.
 
 The Profile-README can be created by creating a new Repository that matches your Username. For example, if your name is `User` would you name your Repository `User`.  
 You know you set it up when you get a message telling you that you discovered a secret.
-
-![image]  
-**Source:** [GitHub Docs]
 
 When creating the Repository, make sure you have setup the following things:
 
