@@ -79,7 +79,7 @@ The `Settings` area contains various settings to configure.
 - [`disabled_events`](#disabled_events)
 - [`whitelisted_events`](#whitelisted_events)
   - [Supported Events](#supported-events)
-- [`commit_username`](#commit_username)
+- [`commit_name`](#commit_name)
 - [`commit_email`](#commit_email)
 - [`url_text`](#url_text)
 - [`date.timezone`](#datetimezone)
@@ -109,7 +109,7 @@ The `readme_file` options sets the path relative to your repository's root-direc
 Only valid Markdown files are supported.
 
 #### `disabled_events`
-> **Default:** [`[comments]`](#supported-events)
+> **Default:** *`Undefined`*
 
 `disabled_events` allows you to set a list of events that should be ignored when updating the activity list.  
 Please see the [list of supported events](#supported-events) for all the events you can disable.
@@ -172,7 +172,7 @@ The following list of events is supported for the [`disabled_events`](#disabled_
 | `star`        | Starring a Repository                             |
 | `wiki`        | Creating a new Wiki page                          |
 
-#### `commit_username`
+#### `commit_name`
 > **Default:** `readme-bot`
 
 This setting allows you to change the name of the account that pushes the Readme Update.
